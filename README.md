@@ -1,68 +1,93 @@
-# Codex Skills
+# tax-skill
 
-这是我的个人 Codex skills 开源仓库，用来整理、分享和维护可复用的 Codex 工作流。
 
-## 仓库结构
 
-```text
-.
-├── skills/
-│   └── <skill-name>/
-│       ├── SKILL.md
-│       ├── agents/
-│       │   └── openai.yaml
-│       ├── scripts/
-│       ├── references/
-│       └── assets/
-├── templates/
-│   └── basic-skill/
-│       └── SKILL.md
-├── CONTRIBUTING.md
-└── LICENSE
+## Getting started
+
+To make it easy for you to get started with GitLab, here's a list of recommended next steps.
+
+Already a pro? Just edit this README.md and make it your own. Want to make it easy? [Use the template at the bottom](#editing-this-readme)!
+
+## Add your files
+
+- [ ] [Create](https://docs.gitlab.com/ee/user/project/repository/web_editor.html#create-a-file) or [upload](https://docs.gitlab.com/ee/user/project/repository/web_editor.html#upload-a-file) files
+- [ ] [Add files using the command line](https://docs.gitlab.com/ee/gitlab-basics/add-file.html#add-a-file-using-the-command-line) or push an existing Git repository with the following command:
+
+```
+cd existing_repo
+git remote add origin http://git.dev.sh.ctripcorp.com/huahz/tax-skill.git
+git branch -M main
+git push -uf origin main
 ```
 
-每个 skill 都应该是一个独立目录，目录名使用小写字母、数字和连字符，例如 `pdf-cleanup`、`github-pr-brief`。
+## Integrate with your tools
 
-## 安装单个 skill
+- [ ] [Set up project integrations](http://git.dev.sh.ctripcorp.com/huahz/tax-skill/-/settings/integrations)
 
-克隆仓库后，把需要的 skill 复制到本机 Codex skills 目录：
+## Collaborate with your team
 
-```powershell
-git clone https://github.com/<your-github-username>/codex-skills.git
-cd codex-skills
-Copy-Item -Recurse .\skills\<skill-name> "$env:USERPROFILE\.codex\skills\"
-```
+- [ ] [Invite team members and collaborators](https://docs.gitlab.com/ee/user/project/members/)
+- [ ] [Create a new merge request](https://docs.gitlab.com/ee/user/project/merge_requests/creating_merge_requests.html)
+- [ ] [Automatically close issues from merge requests](https://docs.gitlab.com/ee/user/project/issues/managing_issues.html#closing-issues-automatically)
+- [ ] [Enable merge request approvals](https://docs.gitlab.com/ee/user/project/merge_requests/approvals/)
+- [ ] [Set auto-merge](https://docs.gitlab.com/ee/user/project/merge_requests/merge_when_pipeline_succeeds.html)
 
-如果设置了 `CODEX_HOME`，也可以复制到：
+## Test and Deploy
 
-```powershell
-Copy-Item -Recurse .\skills\<skill-name> "$env:CODEX_HOME\skills\"
-```
+Use the built-in continuous integration in GitLab.
 
-## 新增 skill
+- [ ] [Get started with GitLab CI/CD](https://docs.gitlab.com/ee/ci/quick_start/index.html)
+- [ ] [Analyze your code for known vulnerabilities with Static Application Security Testing (SAST)](https://docs.gitlab.com/ee/user/application_security/sast/)
+- [ ] [Deploy to Kubernetes, Amazon EC2, or Amazon ECS using Auto Deploy](https://docs.gitlab.com/ee/topics/autodevops/requirements.html)
+- [ ] [Use pull-based deployments for improved Kubernetes management](https://docs.gitlab.com/ee/user/clusters/agent/)
+- [ ] [Set up protected environments](https://docs.gitlab.com/ee/ci/environments/protected_environments.html)
 
-1. 在 `skills/` 下创建一个新的 skill 目录。
-2. 添加必需文件 `SKILL.md`。
-3. 只在确实有用时添加 `scripts/`、`references/`、`assets/`。
-4. 保持 `SKILL.md` 精简，详细资料放到 `references/`。
-5. 不要提交密钥、私有数据、`.env` 文件或账号凭据。
+***
 
-可以从模板开始：
+# Editing this README
 
-```powershell
-Copy-Item -Recurse .\templates\basic-skill .\skills\my-skill
-```
+When you're ready to make this README your own, just edit this file and use the handy template below (or feel free to structure it however you want - this is just a starting point!). Thanks to [makeareadme.com](https://www.makeareadme.com/) for this template.
 
-然后修改 `skills/my-skill/SKILL.md` 里的 `name`、`description` 和正文。
+## Suggestions for a good README
 
-## 发布前检查
+Every project is different, so consider which of these sections apply to yours. The sections used in the template are suggestions for most open source projects. Also keep in mind that while a README can be too long and detailed, too long is better than too short. If you think your README is too long, consider utilizing another form of documentation rather than cutting out information.
 
-- `SKILL.md` 包含 YAML frontmatter，并且至少有 `name` 和 `description`。
-- skill 名称和目录名一致，使用小写连字符格式。
-- 说明只包含 Codex 执行任务真正需要的内容。
-- 脚本可以在干净环境中运行，并且没有硬编码本机私有路径。
-- 没有提交 secrets、tokens、cookies、私钥或个人敏感文件。
+## Name
+Choose a self-explaining name for your project.
 
-## 许可
+## Description
+Let people know what your project can do specifically. Provide context and add a link to any reference visitors might be unfamiliar with. A list of Features or a Background subsection can also be added here. If there are alternatives to your project, this is a good place to list differentiating factors.
 
-本仓库默认使用 MIT License。单个 skill 如果需要不同许可，应在对应目录中单独说明。
+## Badges
+On some READMEs, you may see small images that convey metadata, such as whether or not all the tests are passing for the project. You can use Shields to add some to your README. Many services also have instructions for adding a badge.
+
+## Visuals
+Depending on what you are making, it can be a good idea to include screenshots or even a video (you'll frequently see GIFs rather than actual videos). Tools like ttygif can help, but check out Asciinema for a more sophisticated method.
+
+## Installation
+Within a particular ecosystem, there may be a common way of installing things, such as using Yarn, NuGet, or Homebrew. However, consider the possibility that whoever is reading your README is a novice and would like more guidance. Listing specific steps helps remove ambiguity and gets people to using your project as quickly as possible. If it only runs in a specific context like a particular programming language version or operating system or has dependencies that have to be installed manually, also add a Requirements subsection.
+
+## Usage
+Use examples liberally, and show the expected output if you can. It's helpful to have inline the smallest example of usage that you can demonstrate, while providing links to more sophisticated examples if they are too long to reasonably include in the README.
+
+## Support
+Tell people where they can go to for help. It can be any combination of an issue tracker, a chat room, an email address, etc.
+
+## Roadmap
+If you have ideas for releases in the future, it is a good idea to list them in the README.
+
+## Contributing
+State if you are open to contributions and what your requirements are for accepting them.
+
+For people who want to make changes to your project, it's helpful to have some documentation on how to get started. Perhaps there is a script that they should run or some environment variables that they need to set. Make these steps explicit. These instructions could also be useful to your future self.
+
+You can also document commands to lint the code or run tests. These steps help to ensure high code quality and reduce the likelihood that the changes inadvertently break something. Having instructions for running tests is especially helpful if it requires external setup, such as starting a Selenium server for testing in a browser.
+
+## Authors and acknowledgment
+Show your appreciation to those who have contributed to the project.
+
+## License
+For open source projects, say how it is licensed.
+
+## Project status
+If you have run out of energy or time for your project, put a note at the top of the README saying that development has slowed down or stopped completely. Someone may choose to fork your project or volunteer to step in as a maintainer or owner, allowing your project to keep going. You can also make an explicit request for maintainers.
