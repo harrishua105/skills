@@ -1,0 +1,4 @@
+interface:
+  display_name: "澳大利亚访客签证"
+  short_description: "准备澳大利亚 Visitor visa 旅游签证申请。"
+  default_prompt: "帮我准备澳大利亚 Visitor visa 旅游签证申请。"
