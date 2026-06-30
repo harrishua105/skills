@@ -1,0 +1,19 @@
+wrap-up/SKILL.md
+  s_20f8262c8dd73b::t_f822335a3f69d7 18-19,34-42,62
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.26-trip",
+  "base_commit_sha": "ab7772fe3182ed8f55d8cfacb3a1189e8a214e97",
+  "prompts": {},
+  "sessions": {
+    "s_20f8262c8dd73b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a237c2d1-43ac-49c4-8875-2c6a441b23b6",
+        "model": "deepseek-v4-pro"
+      },
+      "human_author": "Harris HUA （华泓喆） <huahz@trip.com>"
+    }
+  }
+}
